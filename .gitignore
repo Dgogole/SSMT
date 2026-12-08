@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.a
+*.egg-info/
+
+# Build and environment
+build/
+dist/
+.venv/
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+.env.*
+.DS_Store
+
+# Generated artifacts
+/experiments/
+/releases/
+/files/
+
+# Configurations
+/config/*
+!/config/SSMT.yaml
+!/config/pretrain.yaml
+
+# Dataset splits
+/data/*
+!/data/ssmt/
+!/data/pretrain/
+/data/*/*
+!/data/*/train.txt
+!/data/*/val.txt
+!/data/*/test.txt
+
+# Scripts
+/scripts/*
+!/scripts/preprocess/
+!/scripts/main/
+/scripts/main/*
+!/scripts/main/pretrain.sh
+!/scripts/main/train.sh
+!/scripts/main/test.sh
